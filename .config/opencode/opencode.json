@@ -1,0 +1,15 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "lsp": true,
+  "instructions": [
+    "~/.config/opencode/instructions/rust-skills.md"
+  ],
+  "skills": {
+    "paths": [
+      "/Users/amin/.config/opencode/skills/rust-skills/skills"
+    ]
+  },
+  "plugins": [
+    "@dietrichgebert/ponytail"
+  ]
+}
