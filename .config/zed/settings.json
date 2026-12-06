@@ -125,5 +125,25 @@
     "mode": "system",
     "light": "One Light",
     "dark": "One Dark Pro",
-  }
+  },
+  "theme_overrides": {
+    "One Dark Pro": {
+      "syntax": {
+        // locals (unchanged)
+        "variable": { "color": "#e06c75" },
+        // struct fields + field access
+        "property": { "color": "#7dcfff" },
+        // function parameters
+        "variable.parameter": { "color": "#d19a66" },
+        // user-defined types (unchanged)
+        "type": { "color": "#e5c07b" },
+        // i32, u8, str, bool, ...
+        "type.builtin": { "color": "#ff79c6" },
+        // traits
+        "type.interface": { "color": "#98c379" },
+        // self
+        "variable.special": { "color": "#c678dd" },
+      },
+    },
+  },
 }
