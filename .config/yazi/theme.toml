@@ -61,3 +61,43 @@ border = { fg = "#ff8c00" }
 [help]
 border = { fg = "#ff8c00" }
 chord  = { fg = "#ffb347" }
+
+[indicator]
+parent  = { fg = "#cc4400", reversed = true }
+current = { fg = "#ff8c00", reversed = true }
+
+[filetype]
+rules = [
+	{ mime = "**/image/*", fg = "yellow" },
+	{ mime = "**/{audio,video}/*", fg = "magenta" },
+	{ mime = "**/application/{zip,rar,7z*,tar,gzip,xz,zstd,bzip*,lzma,compress,archive,cpio,arj,xar,ms-cab*}", fg = "red" },
+	{ mime = "**/application/{pdf,doc,rtf}", fg = "cyan" },
+	{ mime = "vfs/{absent,stale}", fg = "gray" },
+	{ url = "*", is = "orphan", bg = "red" },
+	{ url = "*", is = "exec", fg = "green" },
+	{ url = "*", is = "dummy", bg = "red" },
+	{ url = "*/", is = "dummy", bg = "red" },
+	{ url = "*/", fg = "#ff8c00" },
+]
+
+[icon]
+prepend_dirs = [
+	{ name = ".config", text = "", fg = "#ff8c00" },
+	{ name = ".git", text = "", fg = "#ff8c00" },
+	{ name = ".github", text = "", fg = "#ff8c00" },
+	{ name = ".npm", text = "", fg = "#ff8c00" },
+	{ name = "Desktop", text = "", fg = "#ff8c00" },
+	{ name = "Development", text = "", fg = "#ff8c00" },
+	{ name = "Documents", text = "", fg = "#ff8c00" },
+	{ name = "Downloads", text = "", fg = "#ff8c00" },
+	{ name = "Library", text = "", fg = "#ff8c00" },
+	{ name = "Movies", text = "", fg = "#ff8c00" },
+	{ name = "Music", text = "", fg = "#ff8c00" },
+	{ name = "Pictures", text = "", fg = "#ff8c00" },
+	{ name = "Public", text = "", fg = "#ff8c00" },
+	{ name = "Videos", text = "", fg = "#ff8c00" },
+]
+prepend_conds = [
+	{ if = "dir & hovered", text = "", fg = "#ff8c00" },
+	{ if = "dir", text = "", fg = "#ff8c00" },
+]
