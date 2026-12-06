@@ -5,21 +5,125 @@
 //
 // To see all of Zed's default settings without changing your
 // custom settings, run `zed: open default settings` from the
-// command palette
+// command palette (cmd-shift-p / ctrl-shift-p)
 {
-  "assistant": {
-    "default_model": {
-      "provider": "zed.dev",
-      "model": "claude-3-5-sonnet-20240620"
+  "markdown_preview": {
+    "limit_content_width": true,
+    "open_markdown_files_in_preview": false
+  },
+  "edit_predictions": {
+    "provider": "zed"
+  },
+  "cli_default_open_behavior": "new_window",
+  "project_panel": {
+    "dock": "left"
+  },
+  "outline_panel": {
+    "dock": "left"
+  },
+  "collaboration_panel": {
+    "dock": "left"
+  },
+  "language_models": {
+    "openai_compatible": {
+      },
+  },
+  "agent_servers": {
+    "antigravity-acp": {
+      "default_config_options": {
+        "mode": "auto_edit",
+        "model": "gemini-4-neon"
+      },
+      "type": "registry"
     },
-    "version": "2"
+    "opencode": {
+      "default_config_options": {
+        "effort": "max",
+        "mode": "plan",
+        "model": "opencode-go/deepseek-v4-flash"
+      },
+      "type": "registry",
+      "favorite_config_option_values": {
+        "model": [
+          "opencode-go/kimi-k2.7-code",
+          "opencode-go/deepseek-v4-flash",
+        ]
+      }
+    },
+    "codex-acp": {
+      "type": "registry",
+    },
+    "claude-acp": {
+      "default_config_options": {
+        "fast": true,
+        "effort": "default",
+        "model": "sonnet",
+        "mode": "bypassPermissions"
+      },
+      "type": "registry",
+    },
+  },
+  "git_panel": {
+    "dock": "left",
+    "tree_view": true,
+  },
+  "agent": {
+    "threads_sidebar": {
+      "position": "right"
+    },
+    "dock": "right",
+    "default_model": {
+      "enable_thinking": true,
+      "provider": "openrouter",
+      "model": "deepseek/deepseek-v4-flash",
+    },
+    "inline_assistant_model": {
+      "provider": "openrouter",
+      "model": "minimax/minimax-m2.7",
+    },
+    "commit_message_model": {
+      "provider": "openrouter",
+      "model": "google/gemini-3.1-flash-lite",
+    },
+  },
+  "icon_theme": "Material Icon Theme",
+  "base_keymap": "VSCode",
+  "context_servers": {
+    "mcp-server-sequential-thinking": {
+      "enabled": false,
+      "settings": {},
+    },
+    "mcp-server-context7": {
+      "enabled": true,
+      "settings": {},
+    },
+    "mcp-server-github": {
+      "enabled": true,
+      "settings": {
+        "github_personal_access_token": "",
+      },
+    },
+  },
+  "languages": {
+    "Python": {
+      "language_servers": [
+        "ty",
+        "ruff",
+        "!basedpyright",
+        "!pyrefly",
+        "!pyright",
+        "!pylsp",
+      ],
+    },
   },
   "ui_font_size": 16,
+  "minimap": { "show": "always" },
   "buffer_font_size": 16,
-  "terminal": { "font_family": "JetBrainsMono Nerd Font" },
+  "wrap_guides": [100],
+  "terminal": { "font_family": "MonaspiceNe Nerd Font Mono" },
   "theme": {
     "mode": "system",
     "light": "One Light",
-    "dark": "One Dark"
+    "dark": "One Dark Pro",
   }
 }
