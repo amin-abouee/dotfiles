@@ -1,0 +1,63 @@
+# Black + orange. Merged on top of Yazi's built-in dark preset.
+# Update: ya pkg upgrade (only affects flavors, not this file).
+
+[app]
+overall = { bg = "#000000", fg = "#d6d6d6" }
+
+[mgr]
+cwd             = { fg = "#ff8c00", bold = true }
+find_keyword    = { fg = "#000000", bg = "#ff8c00", bold = true }
+find_position   = { fg = "#ff8c00", bg = "#1a1a1a", bold = true }
+marker_selected = { fg = "#ff8c00", bg = "#ff8c00" }
+count_selected  = { fg = "#000000", bg = "#ff8c00" }
+border_style    = { fg = "#333333" }
+
+[tabs]
+active   = { fg = "#000000", bg = "#ff8c00", bold = true }
+inactive = { fg = "#ff8c00", bg = "#1a1a1a" }
+
+[mode]
+normal_main = { fg = "#000000", bg = "#ff8c00", bold = true }
+normal_alt  = { fg = "#ff8c00", bg = "#1a1a1a" }
+select_main = { fg = "#000000", bg = "#ffb347", bold = true }
+select_alt  = { fg = "#ffb347", bg = "#1a1a1a" }
+unset_main  = { fg = "#000000", bg = "#cc4400", bold = true }
+unset_alt   = { fg = "#cc4400", bg = "#1a1a1a" }
+
+[status]
+overall   = { bg = "#0a0a0a" }
+perm_type = { fg = "#ff8c00" }
+
+[which]
+border = { fg = "#ff8c00" }
+cand   = { fg = "#ffb347" }
+desc   = { fg = "#a0a0a0" }
+
+[confirm]
+border = { fg = "#ff8c00" }
+title  = { fg = "#ff8c00" }
+
+[spot]
+border  = { fg = "#ff8c00" }
+title   = { fg = "#ff8c00" }
+tbl_col = { fg = "#ff8c00" }
+
+[notify]
+title_warn = { fg = "#ff8c00" }
+
+[pick]
+border = { fg = "#ff8c00" }
+active = { fg = "#ff8c00", bold = true }
+
+[input]
+border = { fg = "#ff8c00" }
+
+[cmp]
+border = { fg = "#ff8c00" }
+
+[tasks]
+border = { fg = "#ff8c00" }
+
+[help]
+border = { fg = "#ff8c00" }
+chord  = { fg = "#ffb347" }
